@@ -84,9 +84,9 @@ input.q::placeholder{color:var(--muted)}
 
 <div class="hero">
   <h1>Hermes Agent 可以做到什麼？</h1>
-  <p class="sub">99 個真實案例，告訴你 Hermes 如何自動化你的工作流程——以及需要安裝哪些 Skill 才能做到。</p>
+  <p class="sub">100 個真實案例，告訴你 Hermes 如何自動化你的工作流程——以及需要安裝哪些 Skill 才能做到。</p>
   <div class="stats">
-    <div class="stat"><b>99</b><span>真實案例</span></div>
+    <div class="stat"><b>100</b><span>真實案例</span></div>
     <div class="stat"><b>15</b><span>使用情境</span></div>
     <div class="stat"><b>90%</b><span>最高省費</span></div>
     <div class="stat"><b>$10/月</b><span>最低運作成本</span></div>
@@ -212,7 +212,8 @@ const URLS={
 96:"https://gist.github.com/olafgeibig/c51474131c2f5802a699dc7edfac04ad",
 97:"https://github.com/0xNyk/awesome-hermes-agent",
 98:"https://www.producthunt.com/products/clawdi/built-with",
-99:"https://mranand.substack.com/p/inside-hermes-agent-how-a-self-improving"
+99:"https://mranand.substack.com/p/inside-hermes-agent-how-a-self-improving",
+100:"https://github.com/kaochaoting/ai-persona-os"
 };
 const D=[
 {n:1,src:"Twitter",cat:"開發工作流程",t:"每天並行跑 12 個 Hermes 實例",by:"@Teknium",
@@ -807,7 +808,13 @@ result:"第三方獨立評測：最佳自我改進代理；越用越聰明，越
 pain:"在 Telegram 上同時管理多個不同領域的 AI 工作流，容易互相干擾。",
 does:["每個 Telegram 私有話題對應完全獨立的工作流程","各話題有自己專屬的 Skill 綁定","代理自動從完成的工作流提取有效方法並寫成 Skill","新的類似問題自動載入對應 Skill","多個高度專業化的工作流並行運作，互不干擾"],
 skills:["Telegram 私有話題整合","工作流隔離配置","Skill 自動提取（SKILL.md 生成）","多 Skill 綁定管理"],
-result:"多個完全隔離的 AI 工作流並行運作，各自持續優化，互不影響。"}
+result:"多個完全隔離的 AI 工作流並行運作，各自持續優化，互不影響。"},
+
+{n:100,src:"GitHub",cat:"生態系工具",t:"AI Persona OS — 開源數位人格錨點框架",by:"Kairos Studio（@kaochaoting）",
+pain:"AI 代理的人格隨 session 漂移——同一套提示詞換個模型就走味。多代理之間沒有標準化互動協議，各自為政。想要建立有固定人格的 AI 助理沒有現成框架可用。",
+does:["結構化數位人格錨點（Persona Anchor Schema）— 把身份、語氣、價值觀鎖定在版本控制的設定檔中，跨 session / 跨模型保持一致", "數位人格錨點互動協議（Persona Anchor Interaction Protocol）— 定義 AI 代理之間的身份錨定、工作流接力、角色互補規則，讓多代理協作有標準可循", "90+ 可重用 Skill 函式庫 — 涵蓋創意媒體管線（生圖、影片）、DevOps 自動化、MLOps 訓練推理、數據科學等", "跨平台統一後端（Discord + Telegram + CLI）— 一個 Hermes 實例服務多個平台", "開源 MIT 授權，社群可直接 fork 自訂人格設定，並在 hub.agentsworld.live 查看展示"],
+skills:["Persona Anchor Schema（人格錨點設定檔）", "Persona Anchor Interaction Protocol 配置", "Multi-Agent Orchestration", "多平台訊息閘道（Discord / Telegram）"],
+result:"第一個以「固定數位人格」為核心設計的開源 Hermes 框架。GitHub 公開倉庫提供完整的人格設定範本、互動協議文檔、以及 90+ Skill 整合指引。"}
 ];
 
 const srcBadge={Twitter:"b-tw",GitHub:"b-gh",YouTube:"b-yt",Blog:"b-blog",HN:"b-hn",Reddit:"b-rd",Podcast:"b-pk",LinkedIn:"b-li",ProductHunt:"b-ph"};
